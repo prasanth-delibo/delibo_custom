@@ -1,0 +1,2 @@
+recursive-include delibo_custom *
+recursive-exclude *.pyc
